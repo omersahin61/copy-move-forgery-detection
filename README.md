@@ -17,6 +17,7 @@ Projede iki farklı yöntem karşılaştırılmıştır:
 
 
 ```text
-Giriş görüntüsü → ORB → Eşleştirme → Vektör kümeleme → RANSAC → Maske → Morfolojik iyileştirme 
+Giriş görüntüsü → ORB → Eşleştirme → Vektör kümeleme → RANSAC → Maske → Morfolojik iyileştirme
 
-## Kullanılan Veri Seti
+
+
