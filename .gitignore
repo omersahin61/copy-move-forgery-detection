@@ -1,0 +1,35 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Virtual environment
+.venv/
+venv/
+env/
+
+# Dataset files
+dataset/raw/
+dataset/images/
+dataset/masks/
+*.rar
+*.zip
+*.7z
+
+# Results
+results/
+*.csv
+
+# IDE
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Large generated files
+*.mp4
+*.avi
+*.mov
